@@ -35,10 +35,10 @@ python travel_planner.py
 Example:
 
 ```
-Which city? Jaipur
-1. Amber Fort - hilltop fort with mirrored halls, go early
-2. Hawa Mahal - the pink facade, best in morning light
-3. City Palace - royal courtyards and a textile museum
+Which city? Chennai
+1. Marina Beach - iconic beach perfect for sunset views, go in the evening.                                                                 │
+│  2. Kapaleeshwarar Temple - stunning ancient temple, visit early for fewer crowds.                                                                         │
+│  3. Fort St. George - historical fort with a museum, check opening hours in advance.      
 ```
 
 ## How it works
